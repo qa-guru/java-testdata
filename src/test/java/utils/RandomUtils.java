@@ -14,7 +14,6 @@ public class RandomUtils {
 
     }
 
-
    public static String getRandomString(int len) {
 //        String AB = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
         String AB = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
@@ -72,8 +71,6 @@ public class RandomUtils {
 //
 //       return genders[randomInt];
 //    }
-
-
 
     public static String getRandomGender() {
         String[] genders = {"Male", "Female", "Other"};
